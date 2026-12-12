@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 Lab 7 - Unsplash Image Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Unsplash Image Search</h1>
+        <p class="sub">Lab 7: XHR, fetch with Promises, and fetch with async/await</p>
+    </header>
+
+    <section class="controls">
+        <input type="text" id="query" placeholder="Search photos (e.g. mountains) and press Enter">
+        <div class="buttons">
+            <button id="btn-xhr">Search with XHR</button>
+            <button id="btn-fetch">Search with fetch (Promises)</button>
+            <button id="btn-async">Search with async/await</button>
+        </div>
+        <details class="key-box">
+            <summary>API key settings</summary>
+            <p>Paste your Unsplash Access Key here (saved only in this browser), or put it in <code>config.js</code>.</p>
+            <input type="text" id="api-key" placeholder="Unsplash Access Key">
+            <button id="save-key">Save key</button>
+        </details>
+        <p id="status" class="status"></p>
+    </section>
+
+    <main id="results" class="grid"></main>
+
+    <div id="lightbox" class="lightbox hidden">
+        <img id="lightbox-img" alt="">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
